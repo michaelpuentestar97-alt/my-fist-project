@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Página de Contacto - LAB-1" />
+    <title>Contacto - Mi Primer Proyecto</title>
+    <link rel="stylesheet" href="../resource/css/style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header>
+        <h1 class="titulo">Ponte en Contacto</h1>
+        <p class="subtitulo">Nos encantaría escuchar de ti</p>
+      </header>
+
+      <section class="contenido">
+        <p>Si tienes alguna pregunta o sugerencia, completa el formulario a continuación y nos pondremos en contacto contigo lo antes posible.</p>
+      </section>
+
+      <section class="form-container">
+        <form class="formulario">
+          <div class="form-group">
+            <label for="nombre">Nombre Completo:</label>
+            <input type="text" id="nombre" name="nombre" required placeholder="Juan Pérez" />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Correo Electrónico:</label>
+            <input type="email" id="email" name="email" required placeholder="tu@email.com" />
+          </div>
+
+          <div class="form-group">
+            <label for="telefono">Teléfono:</label>
+            <input type="tel" id="telefono" name="telefono" placeholder="+34 912 345 678" />
+          </div>
+
+          <div class="form-group">
+            <label for="asunto">Asunto:</label>
+            <select id="asunto" name="asunto" required>
+              <option value="">Selecciona un asunto</option>
+              <option value="consulta">Consulta General</option>
+              <option value="soporte">Soporte Técnico</option>
+              <option value="sugerencia">Sugerencia</option>
+              <option value="otro">Otro</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="mensaje">Mensaje:</label>
+            <textarea id="mensaje" name="mensaje" rows="6" required placeholder="Escribe tu mensaje aquí..."></textarea>
+          </div>
+
+          <button type="submit" class="btn-submit">Enviar Mensaje</button>
+        </form>
+      </section>
+
+      <section class="contact-info">
+        <h2>Información de Contacto</h2>
+        <div class="info-items">
+          <div class="info-item">
+            <h3>📍 Dirección</h3>
+            <p>Calle Principal 123, Madrid 28001, España</p>
+          </div>
+          <div class="info-item">
+            <h3>📞 Teléfono</h3>
+            <p>+34 912 345 678</p>
+          </div>
+          <div class="info-item">
+            <h3>📧 Email</h3>
+            <p>contacto@miproyecto.com</p>
+          </div>
+          <div class="info-item">
+            <h3>🕐 Horarios</h3>
+            <p>Lunes a Viernes: 9:00 - 18:00</p>
+          </div>
+        </div>
+      </section>
+
+      <nav class="links-group">
+        <a href="../Index.html" class="link">Inicio</a>
+        <a href="product.html" class="link">Productos</a>
+      </nav>
+    </main>
+  </body>
+</html>
